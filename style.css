@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 60px;
+  background: black;
+  color: white;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+input {
+  font-size: 18px;
+  padding: 5px;
+}
+
+.hidden {
+  display: none;
+}

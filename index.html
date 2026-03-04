@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>🔥 Hardcore Alarm</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<h1>🔥 Hardcore Alarm</h1>
+
+<input type="time" id="alarmTime">
+
+<br><br>
+
+<button onclick="enableAudio()">🔊 Audio aktivieren</button>
+<button onclick="setAlarm()">⏰ Alarm setzen</button>
+
+<div id="challenge" class="hidden">
+  <h2>Löse die Aufgabe zum Stoppen:</h2>
+  <p id="mathQuestion"></p>
+  <input type="number" id="answer">
+  <br><br>
+  <button onclick="checkAnswer()">Alarm stoppen</button>
+</div>
+
+<audio id="alarmSound" loop>
+  <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
